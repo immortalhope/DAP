@@ -1,0 +1,74 @@
+# -------------------------------
+# Python / Conda project .gitignore
+# -------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Conda / virtual environment directories
+.env/
+.venv/
+venv/
+env/
+conda-env/
+.conda/
+*.conda
+*.log
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python egg metadata and build directories
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# VS Code / IDE settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Data files (large, raw, or temporary)
+data/raw/
+data/tmp/
+*.csv
+*.tsv
+*.json
+*.h5
+*.pkl
+*.zip
+*.tar
+*.gz
+*.npy
+*.pdf
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook autosave
+*.ipynb_checkpoints
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
