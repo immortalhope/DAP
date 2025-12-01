@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==1.26.4
+matplotlib==3.10.7
+scipy==1.10.0
+scikit-learn==1.7.2
+rdkit==2025.9.1
+
+polaris-lib     
+# fairchem
