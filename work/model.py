@@ -64,6 +64,17 @@ class GCNModel(nn.Module):
         elif self.task == "classification":
             return F.binary_cross_entropy_with_logits(preds, y.float())
 
+
+    def compute_ind_loss(self, preds, y):
+        """
+        Compute loss for inductive learning where all nodes in batch are labeled.
+        No masking needed.
+        """
+        if self.task == "regression":
+            return F.mse_loss(preds, y)
+        elif self.task == "classification":
+            return F.binary_cross_entropy_with_logits(preds, y.float())
+
     # ============================================================
     # Predict function (no grad, eval mode)
     # ============================================================
